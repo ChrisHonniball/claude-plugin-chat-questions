@@ -1,0 +1,14 @@
+{
+  "name": "chrishonniball-chat-questions",
+  "description": "Claude plugins by Chris Honniball",
+  "owner": {
+    "name": "Chris Honniball"
+  },
+  "plugins": [
+    {
+      "name": "chat-questions",
+      "source": "./plugins/chat-questions",
+      "description": "Interactive question widget for answering Claude's questions in chat"
+    }
+  ]
+}
